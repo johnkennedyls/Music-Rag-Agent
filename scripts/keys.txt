@@ -1,0 +1,9 @@
+#Supabase auth
+SUPABASE_URL = "https://phiwlbnnhdwrvgpbajul.supabase.co"
+SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBoaXdsYm5uaGR3cnZncGJhanVsIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc0NTYzMDA0NCwiZXhwIjoyMDYxMjA2MDQ0fQ.VBb4dCilqh_Up3ai49lfx1GG7EJrS0I6s1XgjKyJnqY"
+
+# ---------------------------------------------------------------------------------
+
+# --- Configuración de Gemini ---
+# --- ¡¡¡ ASEGÚRATE DE REEMPLAZAR ESTO CON TU CLAVE API REAL !!! ---
+GEMINI_API_KEY = "AIzaSyB_4oI-Zlf8XNSgeMc3Z0zXcMS7PSo9SMM" # <-- ¡¡¡ REEMPLAZA ESTO !!!
